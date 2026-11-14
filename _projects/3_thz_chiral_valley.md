@@ -25,10 +25,8 @@ This project investigates topological wave transport in terahertz photonic struc
 
 ## Numerical modeling and optimization
 
-The following figures show my numerical modeling and design-optimization work during the NTU visit.
-
 {% include figure.liquid path="assets/img/projects/thz_valley/3D.png" title="Three-dimensional bulk-band calculations" alt="Calculated Chern and valley photonic-crystal bulk bands and representative eigenfields with a 10 micrometre air layer" class="img-fluid rounded" %}
-<div class="caption">Calculated bulk bands and representative eigenfields of the Chern photonic crystal (left) and valley photonic crystal (right), using three-dimensional models with a 10 μm air layer. These simulations examine the influence of the finite air layer on the photonic bands.</div>
+<div class="caption">Calculated bulk bands and representative eigenfields of the Chern photonic crystal (left) and valley photonic crystal (right), using three-dimensional models with a 10 μm air layer.</div>
 
 ### Comparing two-dimensional and three-dimensional models
 
@@ -45,9 +43,11 @@ The following figures show my numerical modeling and design-optimization work du
 ### Earlier design iteration
 
 {% include figure.liquid path="assets/img/projects/thz_valley/early_design_bands_modes.png" title="Earlier-design bands and eigenmode profiles" alt="Projected bands, an enlarged spectral region, and three eigenmode field profiles from an earlier Chern–valley interface design" class="img-fluid rounded" %}
-<div class="caption">Calculated projected bands and selected eigenmode field profiles for an earlier Chern–valley interface design. The marked states in the enlarged spectral region correspond to the three field profiles on the right, illustrating their different spatial localization. This figure documents an earlier design iteration; its geometry and frequencies differ from those of the later optimized design.</div>
+<div class="caption">Projected bands and eigenmode fields for an earlier interface geometry. The three marked states correspond to the field profiles on the right. This geometry has a different frequency range from the later design.</div>
 
 ### Fabrication-tolerance study
 
 {% include figure.liquid path="assets/img/projects/thz_valley/fabrication_tolerance.png" title="Numerical fabrication-tolerance analysis" alt="Calculated band-edge frequencies and bandgap overlap as functions of hole-radius deviation" class="img-fluid rounded" %}
-<div class="caption">Calculated Chern and valley photonic-crystal band edges versus hole-radius deviation. The bulk-bandgap overlap persists across ±2.5 μm in radius (±5 μm in diameter).</div>
+<div class="caption">Calculated Chern and valley photonic-crystal bulk gaps versus hole-radius deviation, with overlap across ±2.5 μm in radius (±5 μm in diameter).</div>
+
+Next steps are to test the stability of the revised interface bands and use full-wave simulations to assess propagation and valley selectivity.
