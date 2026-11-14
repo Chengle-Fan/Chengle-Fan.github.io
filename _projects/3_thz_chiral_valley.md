@@ -51,5 +51,5 @@ The following figures show my numerical modeling and design-optimization work du
 
 ### Fabrication-tolerance study
 
-{% include figure.liquid path="assets/img/projects/thz_valley/fabrication_tolerance.png" title="Numerical fabrication-tolerance analysis" alt="Calculated band-edge frequencies and bandgap overlap as functions of hole-diameter error" class="img-fluid rounded" %}
-<div class="caption">Numerical fabrication-tolerance analysis: calculated band-edge frequencies of the Chern and valley photonic crystals as functions of hole-diameter error. The shaded intervals show that their bandgap overlap is retained across the scanned error range.</div>
+{% include figure.liquid path="assets/img/projects/thz_valley/fabrication_tolerance.png" title="Numerical fabrication-tolerance analysis" alt="Calculated band-edge frequencies and bandgap overlap as functions of hole-radius deviation" class="img-fluid rounded" %}
+<div class="caption">Numerical fabrication-tolerance analysis: calculated band-edge frequencies of the Chern and valley photonic crystals as functions of hole-radius deviation. The ±2.5 μm radius range corresponds to diameter deviations of ±5 μm. The shaded intervals show that their bulk bandgap overlap is retained across the scanned range. Stability of the revised interface window, full-wave propagation, and valley selectivity remain to be assessed.</div>
