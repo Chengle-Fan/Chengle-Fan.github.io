@@ -9,7 +9,7 @@ short_title: "Pseudospin-locked chiral edge states"
 platform: "Microwave photonic crystals"
 role: "Modeling, design, experiments & manuscript preparation"
 status: "Submitted to Physical Review Letters"
-summary: "Investigating pseudospin-selective chiral transport and photonic routing through full-wave modeling, sample design, and microwave experiments."
+summary: "Pseudospin-selective chiral transport in a gyromagnetic photonic crystal, extended to multiplexing, demultiplexing, and waveguide crossings."
 ---
 
 **Context:** Undergraduate research with Prof. Zhen Gao, Artificial Microstructure Physics Research Group, SUSTech. I am the first-listed co-first author of the manuscript arising from this work.
@@ -27,7 +27,9 @@ How can the internal structure of a photonic mode be used to control where a wav
 - Designed measurement configurations and participated in most of the VNA transmission and near-field experiments.
 - Designed photonic routing structures, wrote the manuscript, and prepared its figures.
 
-The project has given me experience connecting a physical mechanism to a sample design, comparing simulations with measurements, and communicating the resulting study.
+## Results
+
+The measurements show approximately 20 dB directional transmission contrast within the common bulk bandgap. At the waveguide crossing, the two inputs have average measured crosstalk of -14.1 and -15.8 dB over 11.0–11.5 GHz.
 
 ## Current status
 

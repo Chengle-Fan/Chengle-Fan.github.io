@@ -9,7 +9,7 @@ short_title: "Terahertz chiral valley edge states"
 platform: "Terahertz photonic crystals"
 role: "Numerical modeling & design optimization · NTU"
 status: "Simulation and design study"
-summary: "Modeling terahertz Chern–valley interfaces and assessing how magnetic bias, fabrication tolerances, and air layers affect the design."
+summary: "Comparing 2D and 3D Chern–valley interface models and assessing magnetic bias, air-layer effects, and fabrication tolerances."
 ---
 
 **Context:** Visiting Research Student (Non-Graduating), Nanyang Technological University, Singapore, with Prof. Baile Zhang, January 12–April 27, 2026.
@@ -22,8 +22,6 @@ This project investigates topological wave transport in terahertz photonic struc
 
 - Developed 2D and 3D COMSOL models of Chern–valley interfaces to evaluate overlapping bulk bandgaps and interface-localized modes.
 - Optimized a magneto-optic slab geometry while assessing magnetic bias, fabrication tolerances, and finite air-layer effects.
-
-This experience strengthened my ability to compare simplified models with three-dimensional electromagnetic simulations and to incorporate fabrication constraints into numerical design.
 
 ## Numerical modeling and optimization
 
@@ -52,4 +50,4 @@ The following figures show my numerical modeling and design-optimization work du
 ### Fabrication-tolerance study
 
 {% include figure.liquid path="assets/img/projects/thz_valley/fabrication_tolerance.png" title="Numerical fabrication-tolerance analysis" alt="Calculated band-edge frequencies and bandgap overlap as functions of hole-radius deviation" class="img-fluid rounded" %}
-<div class="caption">Numerical fabrication-tolerance analysis: calculated band-edge frequencies of the Chern and valley photonic crystals as functions of hole-radius deviation. The ±2.5 μm radius range corresponds to diameter deviations of ±5 μm. The shaded intervals show that their bulk bandgap overlap is retained across the scanned range. Stability of the revised interface window, full-wave propagation, and valley selectivity remain to be assessed.</div>
+<div class="caption">Calculated Chern and valley photonic-crystal band edges versus hole-radius deviation. The bulk-bandgap overlap persists across ±2.5 μm in radius (±5 μm in diameter).</div>

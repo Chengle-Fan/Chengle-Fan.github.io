@@ -20,7 +20,7 @@ announcements:
     <p class="intro-lead">I explore how the architecture of matter opens new possibilities for light.</p>
     <p>Through electromagnetic modeling, photonic design, and microwave experiments, I study how structure shapes the behavior of light. My interests span two directions: reconfigurable nanophotonic structures that control optical modes and light–matter interactions for tunable devices and sensing; and programmable photonic circuits and optical neural networks for optical information processing and artificial intelligence.</p>
     <div class="action-links">
-      <a class="button-primary" href="{{ '/portfolio/' | relative_url }}">Explore my portfolio <span aria-hidden="true">↗</span></a>
+      <a class="button-primary" href="{{ '/projects/' | relative_url }}">Explore my research <span aria-hidden="true">↗</span></a>
       <a class="button-secondary" href="{{ '/cv/' | relative_url }}">View my CV</a>
     </div>
     <div class="intro-contact"><a class="intro-email" href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a><a class="intro-email" href="mailto:{{ site.data.cv.cv.academic_email }}">{{ site.data.cv.cv.academic_email }}</a></div>
