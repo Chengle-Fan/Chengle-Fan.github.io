@@ -2,9 +2,9 @@
 layout: research
 title: Pseudospin-Locked Chiral Edge States and Photonic Routing
 description: Microwave experiments on one-way edge waves, pseudospin multiplexing and a low-crosstalk waveguide crossing
-img: assets/img/projects/gyromagnetic_phc/crossing.jpg
-cover_class: crossing-panel
-cover_sizes: "(max-width: 680px) 700px, 620px"
+img: assets/img/projects/gyromagnetic_phc/concept.jpeg
+cover_class: chiral-panel
+cover_sizes: "(max-width: 680px) 1320px, 1000px"
 importance: 0
 category: research
 short_title: "Pseudospin-locked chiral edge states"
