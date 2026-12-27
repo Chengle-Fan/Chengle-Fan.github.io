@@ -16,7 +16,7 @@ summary: "We used photonic pseudospin to combine two microwave signals, separate
 
 At 11 GHz, a three-element antenna launched a wave to the right along an interface in our photonic crystal. When we reversed the antenna’s phase sequence, the field stayed near the source. The interface fixed the direction of travel. The source handedness determined whether we could launch the wave.
 
-Kaizhou Shi and I share first authorship of this work in Prof. Zhen Gao’s group at SUSTech. I led the full-wave modeling and sample design, designed the routing devices and measurement setups, and participated in most of the transmission and near-field measurements. I wrote the manuscript and prepared the figures.
+I led the full-wave modeling and sample design, designed the routing devices and measurement setups, and participated in most of the transmission and near-field measurements. I wrote the manuscript and prepared the figures.
 
 [Read the preprint on arXiv](https://arxiv.org/abs/2611.04827v2) · [Full author list]({{ '/publications/' | relative_url }}#fan2026pseudospin)
 
