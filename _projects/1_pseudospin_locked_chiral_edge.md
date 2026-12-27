@@ -33,6 +33,6 @@ The measurements show approximately 20 dB directional transmission contrast with
 
 ## Current status
 
-The manuscript, *Observation of pseudospin-locked chiral edge transport in gyromagnetic photonic crystals*, is under revision at Physical Review Letters. The preprint is available at [arXiv:2611.04827](https://arxiv.org/abs/2611.04827).
+The manuscript, *Observation of Pseudospin-Locked Chiral Edge Transport in Gyromagnetic Photonic Crystals*, is under revision at Physical Review Letters. The preprint is available at [arXiv:2611.04827](https://arxiv.org/abs/2611.04827).
 
 <a class="text-link" href="{{ '/publications/' | relative_url }}">Manuscript and author details <span aria-hidden="true">↗</span></a>

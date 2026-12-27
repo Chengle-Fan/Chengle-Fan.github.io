@@ -8,11 +8,11 @@ category: research
 short_title: "Cavity-controlled helical edge transport"
 platform: "Microwave photonics"
 role: "Experimental contribution"
-status: "Under review"
+status: "Under review at Physical Review Letters"
 summary: "Studying how cavity height changes photonic band topology and the relation between source handedness and edge propagation."
 ---
 
-**Context:** Collaborative research at SUSTech. The manuscript *Cavity-tunable Pseudospin-Hall Topology and Edge Transport* is under review. The preprint is available at [arXiv:2610.20343](https://arxiv.org/abs/2610.20343).
+**Context:** Collaborative research at SUSTech. The manuscript *Cavity-Tunable Pseudospin-Hall Topology and Edge Transport* is under review at Physical Review Letters. The preprint is available at [arXiv:2610.20343](https://arxiv.org/abs/2610.20343).
 
 ## Research focus
 
