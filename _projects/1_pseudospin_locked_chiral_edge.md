@@ -8,7 +8,7 @@ category: research
 short_title: "Pseudospin-locked chiral edge states"
 platform: "Microwave photonic crystals"
 role: "Modeling, design, experiments & manuscript preparation"
-status: "Submitted to Physical Review Letters"
+status: "Under revision at Physical Review Letters"
 summary: "Pseudospin-selective chiral transport in a gyromagnetic photonic crystal, extended to multiplexing, demultiplexing, and waveguide crossings."
 ---
 
@@ -33,6 +33,6 @@ The measurements show approximately 20 dB directional transmission contrast with
 
 ## Current status
 
-The manuscript, *Observation of pseudospin-locked chiral edge transport in gyromagnetic photonic crystals*, has been submitted to Physical Review Letters. The preprint is available at [arXiv:2611.04827](https://arxiv.org/abs/2611.04827).
+The manuscript, *Observation of pseudospin-locked chiral edge transport in gyromagnetic photonic crystals*, is under revision at Physical Review Letters. The preprint is available at [arXiv:2611.04827](https://arxiv.org/abs/2611.04827).
 
 <a class="text-link" href="{{ '/publications/' | relative_url }}">Manuscript and author details <span aria-hidden="true">↗</span></a>
