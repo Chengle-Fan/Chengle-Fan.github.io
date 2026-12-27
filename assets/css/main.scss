@@ -301,6 +301,24 @@ a.button-secondary:hover { background-color: var(--glass-bg-strong); text-decora
 .research-image { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 8 / 5; background: #fff; border: 1px solid var(--global-divider-color); overflow: hidden; border-radius: 4px; }
 .research-image picture { display: block; width: 100%; height: 100%; }
 .research-image img { width: 100%; height: 100%; object-fit: contain; padding: 0.65rem; }
+/* Frame panel 5b of the crossing figure on research cards only. */
+.research-image .crossing-panel {
+  position: relative;
+  width: auto;
+  height: 94%;
+  aspect-ratio: 1.396;
+  border-radius: 0 0 2% 2%;
+  overflow: hidden;
+}
+.research-image .crossing-panel img {
+  position: absolute;
+  width: 207.8%;
+  max-width: none;
+  height: auto;
+  left: -1.88%;
+  top: -121%;
+  padding: 0;
+}
 .research-preview .eyebrow { margin: 1.2rem 0 0.55rem; font-size: 0.75rem; }
 .research-preview h3 { font-family: var(--font-display); font-size: 1.45rem; font-weight: 500; line-height: 1.25; letter-spacing: -0.02em; margin: 0 0 0.85rem; text-wrap: balance; }
 .research-preview h3 a, .research-row h2 a { color: var(--global-text-color); }

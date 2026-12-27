@@ -60,8 +60,10 @@ announcements:
       {% if project.img %}
       <a class="research-image" href="{{ project.url | relative_url }}" tabindex="-1" aria-hidden="true">
         {% assign image_stem = project.img | split: '.' | pop | join: '.' %}
-        <picture>
-          {% if site.imagemagick.enabled %}<source type="image/webp" srcset="{{ image_stem | relative_url }}-480.webp 480w, {{ image_stem | relative_url }}-800.webp 800w" sizes="(max-width: 680px) 90vw, 340px">{% endif %}
+        <picture{% if project.cover_class %} class="{{ project.cover_class }}"{% endif %}>
+          {% if site.imagemagick.enabled %}
+            <source type="image/webp" srcset="{{ image_stem | relative_url }}-480.webp 480w, {{ image_stem | relative_url }}-800.webp 800w{% if project.cover_sizes %}, {{ image_stem | relative_url }}-1400.webp 1400w{% endif %}" sizes="{{ project.cover_sizes | default: '(max-width: 680px) 90vw, 340px' }}">
+          {% endif %}
           <img src="{{ project.img | relative_url }}" alt="" width="640" height="400" loading="lazy">
         </picture>
       </a>

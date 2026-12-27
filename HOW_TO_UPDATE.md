@@ -123,7 +123,7 @@ Nature 三刊要求披露预印本发布情况，并遵守[媒体宣传与禁发
 
 | 项目 | 当前展示 | 当前不展示 |
 | --- | --- | --- |
-| Chiral edge | `concept.jpeg`：概念对比及示意色散，caption 说明性质 | 实验综合图、相图、器件实测结果 |
+| Chiral edge | [arXiv:2611.04827v2](https://arxiv.org/abs/2611.04827v2) 的图 1–5，首页和 Research 列表展示图 5b 的双输入仿真 | 未公开的修稿材料 |
 | Gauge-field duality | `symmetry_duality_concept.png`：概念示意，附理论背景文献 | 具体实现、能带、全波结果及谱图 |
 | Cavity Dirac / refraction | `cavity_schematic.png`：结构概览；`refraction_candidate.png`：初步数值探索 | Dirac 论文完整的实验和能带结果 |
 | THz valley | 恢复五张原始仿真图：3D、2D/3D supercell、早期设计模式及容差分析；用户明确说明这些不是最终论文图片 | 不增加实验结果或“已验证器件”的表述 |
@@ -133,7 +133,9 @@ Nature 三刊要求披露预印本发布情况，并遵守[媒体宣传与禁发
 
 Transport / EP 保持排在研究列表末尾。两图 caption 标明来自合作稿件；EP 的 ±iγ 明确是理论模型的增益／损耗项，不能据此推断个人完成了增益实验。Transport 示意不表示三个阶段在相同频率下的实测传播。
 
-新增图件来源与复现记录（仅从原 PDF 渲染裁取完整面板，没有重画或改变科学内容）：
+Chiral edge 使用作者提供的五张 JPEG 原图，按图号依次保存为 `concept.jpeg`、`phases.jpg`、`interface.jpg`、`multiplexing.jpg` 和 `crossing.jpg`。网站副本仅移除含本地文件路径的 XMP 元数据。更换图 5 时请核对 `crossing-panel` 的取景范围，图 5d、5h 是分别激励两个端口的实测场图。
+
+其他图件来源与复现记录（仅从原 PDF 渲染裁取完整面板，没有重画或改变科学内容）：
 
 - `manuscript_2026-10-10_V1.pdf`，PDF 第 5 页 Fig. 1(g–i)：300 dpi，裁取 `(x=350, y=1840, W=1790, H=375)`；封面 Fig. 1(g) 为 `(350,1840,635,375)`。g 图 Ls 下方的向上箭头属于腔高尺寸标注，应保留。
 - `PRL Manuscript_20260618-1811.pdf`，PDF 第 2 页 Fig. 1(a)：300 dpi，裁取 `(x=221, y=207, W=1005, H=452)`。
